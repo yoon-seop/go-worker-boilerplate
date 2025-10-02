@@ -1,0 +1,15 @@
+env: "production"
+
+worker:
+  size: 16
+server:
+  http_addr: ":80"
+
+# queue:
+#   driver: "redis"
+#   redis:
+#     addr: ""
+#     password: ""
+#     db: 0
+#     list_key: "jobs:default"
+#     brpop_timeout_sec: 5

@@ -1,0 +1,15 @@
+env: "staging"
+
+worker:
+  size: 8
+server:
+  http_addr: ":8080"
+
+# queue:
+#   driver: "redis"
+#   redis:
+#     addr: ""
+#     password: ""
+#     db: 0
+#     list_key: "jobs:default"
+#     brpop_timeout_sec: 5
